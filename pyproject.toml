@@ -1,0 +1,34 @@
+[project]
+name = "npk-fertilizer-precipitation-kinetics"
+version = "1.0.0"
+description = "Supersaturation-driven calcium/magnesium-phosphate precipitation, crystal-growth kinetics, and 28-day storage turbidity/clogging index simulator supporting I-04 NPK liquid fertilizer IoT rig."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Anbuselvan", email = "25ch004-Anbu@users.noreply.github.com" }]
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+npk-fertilizer-precipitation-kinetics = "npk_precip.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/npk_precip"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,7 @@
+{
+  "project_id": "J-04",
+  "data_origin": "deterministic_aqueous_kinetics",
+  "final_ntu_25C": 225.28537851794604,
+  "final_ntu_40C": 290.1695855522132,
+  "mass_closure_25C": 11.999999999999998
+}
